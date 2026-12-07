@@ -1,0 +1,5 @@
+# Saídas de build e instalador
+.vs/
+bin/
+obj/
+Dist/

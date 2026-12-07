@@ -23,6 +23,8 @@ namespace Bingo.Views
         {
 
             InitializeComponent();
+            ThemeManager.Apply(this);
+            UpdateThemeButtonText();
 
             this.newComponent = new();
 
@@ -218,6 +220,8 @@ namespace Bingo.Views
             this.newComponent = new Label();
             SuspendLayout();
             this.newComponent.Font = new Font("Segoe UI", 48F, FontStyle.Bold, GraphicsUnit.Point);
+            this.newComponent.ForeColor = ThemeManager.Fore;
+            this.newComponent.BackColor = ThemeManager.Back;
             this.newComponent.Location = new Point(GetPosition.GetPositionX(number), GetPosition.GetPositionY(number));
             this.newComponent.Name = nameComponent;
             this.newComponent.Size = new Size(140, 100);
@@ -302,10 +306,23 @@ namespace Bingo.Views
 
         }
 
+        private void Btn_Theme_Click(object sender, EventArgs e)
+        {
+            ThemeManager.Toggle();
+            ThemeManager.Apply(this);
+            UpdateThemeButtonText();
+            this.txb_NumberInserted.Focus();
+        }
+
+        private void UpdateThemeButtonText()
+        {
+            this.btn_Theme.Text = ThemeManager.IsDark ? "Tema claro" : "Tema escuro";
+        }
+
         private void SelectBallsToBeRemoved(Object sender, EventArgs e)
         {
             Label labelSelected = ((Label)sender);
-            if(labelSelected.ForeColor == Color.Red) labelSelected.ForeColor = Color.Black;
+            if(labelSelected.ForeColor == Color.Red) labelSelected.ForeColor = ThemeManager.Fore;
             else labelSelected.ForeColor = Color.Red;
         }
 

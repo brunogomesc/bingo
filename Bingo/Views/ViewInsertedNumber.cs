@@ -15,6 +15,7 @@ namespace Bingo.Views
         public ViewInsertedNumber(string number)
         {
             InitializeComponent();
+            Bingo.Utils.ThemeManager.Apply(this);
             this.lbl_Number.Text = number;
         }
 

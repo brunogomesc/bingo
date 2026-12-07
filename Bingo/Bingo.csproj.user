@@ -4,6 +4,9 @@
     <_LastSelectedProfileId>C:\Documentos\Projetos\bingo-master\Bingo\Properties\PublishProfiles\ClickOnceProfile.pubxml</_LastSelectedProfileId>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Views\Form1.cs">
       <SubType>Form</SubType>
     </Compile>
