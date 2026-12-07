@@ -16,6 +16,7 @@ namespace Bingo.Views
         public SaveChurchName()
         {
             InitializeComponent();
+            Bingo.Utils.ThemeManager.Apply(this);
         }
 
         private void Btn_SaveNameChurch_Click(object sender, EventArgs e)

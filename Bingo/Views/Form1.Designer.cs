@@ -34,6 +34,7 @@ namespace Bingo.Views
             this.lnl_Creator = new System.Windows.Forms.LinkLabel();
             this.grb_Functions = new System.Windows.Forms.GroupBox();
             this.btn_Remove = new System.Windows.Forms.Button();
+            this.btn_Theme = new System.Windows.Forms.Button();
             this.btn_Restart = new System.Windows.Forms.Button();
             this.btn_Insert = new System.Windows.Forms.Button();
             this.txb_NumberInserted = new System.Windows.Forms.TextBox();
@@ -60,7 +61,7 @@ namespace Bingo.Views
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lbl_NameChurch.AutoSize = true;
             this.lbl_NameChurch.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lbl_NameChurch.Location = new System.Drawing.Point(17, 368);
+            this.lbl_NameChurch.Location = new System.Drawing.Point(17, 420);
             this.lbl_NameChurch.Name = "lbl_NameChurch";
             this.lbl_NameChurch.Size = new System.Drawing.Size(0, 20);
             this.lbl_NameChurch.TabIndex = 0;
@@ -70,7 +71,7 @@ namespace Bingo.Views
             this.lnl_Creator.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lnl_Creator.AutoSize = true;
-            this.lnl_Creator.Location = new System.Drawing.Point(90, 399);
+            this.lnl_Creator.Location = new System.Drawing.Point(90, 451);
             this.lnl_Creator.Name = "lnl_Creator";
             this.lnl_Creator.Size = new System.Drawing.Size(43, 20);
             this.lnl_Creator.TabIndex = 1;
@@ -82,6 +83,7 @@ namespace Bingo.Views
             this.grb_Functions.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.grb_Functions.Controls.Add(this.btn_Remove);
+            this.grb_Functions.Controls.Add(this.btn_Theme);
             this.grb_Functions.Controls.Add(this.lnl_Creator);
             this.grb_Functions.Controls.Add(this.btn_Restart);
             this.grb_Functions.Controls.Add(this.lbl_NameChurch);
@@ -103,6 +105,16 @@ namespace Bingo.Views
             this.btn_Remove.Text = "Excluir";
             this.btn_Remove.UseVisualStyleBackColor = true;
             this.btn_Remove.Click += new System.EventHandler(this.Btn_Remove_Click);
+            // 
+            // btn_Theme
+            // 
+            this.btn_Theme.Location = new System.Drawing.Point(65, 341);
+            this.btn_Theme.Name = "btn_Theme";
+            this.btn_Theme.Size = new System.Drawing.Size(94, 55);
+            this.btn_Theme.TabIndex = 4;
+            this.btn_Theme.Text = "Tema escuro";
+            this.btn_Theme.UseVisualStyleBackColor = true;
+            this.btn_Theme.Click += new System.EventHandler(this.Btn_Theme_Click);
             // 
             // btn_Restart
             // 
@@ -275,6 +287,7 @@ namespace Bingo.Views
         private LinkLabel lnl_Creator;
         private GroupBox grb_Functions;
         private Button btn_Remove;
+        private Button btn_Theme;
         private Button btn_Restart;
         private Button btn_Insert;
         private TextBox txb_NumberInserted;
